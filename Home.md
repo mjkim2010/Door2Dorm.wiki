@@ -4,7 +4,7 @@
 There are three main components to our application: 
 
 1. The rider view that students use to request a 5SURE.
-2. The [dispatcher view and backend](https://github.com/mjkim2010/Door2Dorm/wiki/Dispatcher-view) that gives 5SURE a look into who has requested rides as well as matching riders with drivers.
+2. The [dispatcher view and backend](https://github.com/mjkim2010/Door2Dorm/wiki/Dispatcher-Web-Screen) that gives 5SURE a look into who has requested rides as well as matching riders with drivers.
 3. The driver view that guides drivers to the next rider to pick up.
 
 ## Table of Content
