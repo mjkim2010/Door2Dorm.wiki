@@ -31,7 +31,7 @@ This section contains information on how to use each of our apps as a driver, ri
 
 ### Backend 
 This section contains information on the design of the backend API endpoints used to communicate between the mobile app and the server. It also contains a documentation on the database attributes.
-- [API endpoints design](https://github.com/StanfordCS194/Team12/wiki/API-Design)
+- [API endpoints design](https://github.com/mjkim2010/Door2Dorm/wiki/API-Design)
 - [Database model](https://github.com/StanfordCS194/Team12/wiki/Database-Model)
 
 ### Frontend
