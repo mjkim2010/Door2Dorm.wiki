@@ -1,5 +1,5 @@
 # Door2Dorm
-<img src=Door2Dorm/assets/images/Door2Dorm2.png height="230" width="230">
+<img src="https://github.com/mjkim2010/Door2Dorm/blob/dc7f5bf5d7d5c67ff6a131b6e92f209bb409b044/assets/images/Door2Dorm2.png" height="230" width="230">
 
 There are three main components to our application: 
 
