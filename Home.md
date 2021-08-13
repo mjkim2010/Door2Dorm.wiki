@@ -1,5 +1,5 @@
 # Door2Dorm
-<img src=assets/images/Door2Dorm2.png height="230" width="230">
+<img src=~/assets/images/Door2Dorm2.png height="230" width="230">
 
 There are three main components to our application: 
 
