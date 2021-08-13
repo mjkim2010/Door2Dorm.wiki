@@ -1,5 +1,5 @@
 # Overview
-In this screen, existing drivers enter their email and password to log in to the app. New drivers can direct themselves to the [Driver Registration Screen](https://github.com/StanfordCS194/Team12/wiki/Driver-Registration-Screen)
+In this screen, existing drivers enter their email and password to log in to the app. New drivers can direct themselves to the [Driver Registration Screen](https://github.com/mjkim2010/Door2Dorm/wiki/Driver-Registration-Screen)
 
 ## Preview
 <img src="https://github.com/mjkim2010/Door2Dorm/blob/main/assets/images/UI/Screen%20Shot%202021-03-19%20at%203.32.07%20PM.png" height="500" width="230">
